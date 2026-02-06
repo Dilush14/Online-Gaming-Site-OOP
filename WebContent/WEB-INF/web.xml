@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" id="WebApp_ID" version="3.0">
+  <display-name>Online Gaming Site</display-name>
+ 
+  <servlet>
+    <servlet-name>AddGameServlet</servlet-name>
+    <servlet-class>com.oop.servlet.AddGameServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>UpdateGameServlet</servlet-name>
+    <servlet-class>com.oop.servlet.UpdateGameServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>DeleteGameServlet</servlet-name>
+    <servlet-class>com.oop.servlet.DeleteGameServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>GetGameServlet</servlet-name>
+    <servlet-class>com.oop.servlet.GetGameServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>ListGameServlet</servlet-name>
+    <servlet-class>com.oop.servlet.ListGameServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>AddScoreServlet</servlet-name>
+    <servlet-class>com.oop.servlet.AddScoreServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>UpdateScoreServlet</servlet-name>
+    <servlet-class>com.oop.servlet.UpdateScoreServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>DeleteScoreServlet</servlet-name>
+    <servlet-class>com.oop.servlet.DeleteScoreServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>GetScoreServlet</servlet-name>
+    <servlet-class>com.oop.servlet.GetScoreServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>ListScoreServlet</servlet-name>
+    <servlet-class>com.oop.servlet.ListScoreServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>AddPlayerServlet</servlet-name>
+    <servlet-class>com.oop.servlet.AddPlayerServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>UpdatePlayerServlet</servlet-name>
+    <servlet-class>com.oop.servlet.UpdatePlayerServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>DeletePlayerServlet</servlet-name>
+    <servlet-class>com.oop.servlet.DeletePlayerServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>GetPlayerServlet</servlet-name>
+    <servlet-class>com.oop.servlet.GetPlayerServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>ListPlayerServlet</servlet-name>
+    <servlet-class>com.oop.servlet.ListPlayerServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>AddReportServlet</servlet-name>
+    <servlet-class>com.oop.servlet.AddReportServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>UpdateReportServlet</servlet-name>
+    <servlet-class>com.oop.servlet.UpdateReportServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>DeleteReportServlet</servlet-name>
+    <servlet-class>com.oop.servlet.DeleteReportServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>GetReportServlet</servlet-name>
+    <servlet-class>com.oop.servlet.GetReportServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>ListReportServlet</servlet-name>
+    <servlet-class>com.oop.servlet.ListReportServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>LoginServlet</servlet-name>
+    <servlet-class>com.oop.servlet.LoginServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>LogoutServlet</servlet-name>
+    <servlet-class>com.oop.servlet.LogoutServlet</servlet-class>
+  </servlet>
+ 
+  <servlet-mapping>
+    <servlet-name>AddGameServlet</servlet-name>
+    <url-pattern>/AddGameServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>UpdateGameServlet</servlet-name>
+    <url-pattern>/UpdateGameServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>DeleteGameServlet</servlet-name>
+    <url-pattern>/DeleteGameServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>GetGameServlet</servlet-name>
+    <url-pattern>/GetGameServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>ListGameServlet</servlet-name>
+    <url-pattern>/ListGameServlet</url-pattern>
+  </servlet-mapping>
+  
+   <servlet-mapping>
+    <servlet-name>AddScoreServlet</servlet-name>
+    <url-pattern>/AddScoreServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>UpdateScoreServlet</servlet-name>
+    <url-pattern>/UpdateScoreServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>DeleteScoreServlet</servlet-name>
+    <url-pattern>/DeleteScoreServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>GetScoreServlet</servlet-name>
+    <url-pattern>/GetScoreServlet</url-pattern>
+  </servlet-mapping>
+  
+   <servlet-mapping>
+    <servlet-name>ListScoreServlet</servlet-name>
+    <url-pattern>/ListScoreServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>AddPlayerServlet</servlet-name>
+    <url-pattern>/AddPlayerServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>UpdatePlayerServlet</servlet-name>
+    <url-pattern>/UpdatePlayerServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>DeletePlayerServlet</servlet-name>
+    <url-pattern>/DeletePlayerServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>GetPlayerServlet</servlet-name>
+    <url-pattern>/GetPlayerServlet</url-pattern>
+  </servlet-mapping>
+  
+   <servlet-mapping>
+    <servlet-name>ListPlayerServlet</servlet-name>
+    <url-pattern>/ListPlayerServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>AddReportServlet</servlet-name>
+    <url-pattern>/AddReportServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>UpdateReportServlet</servlet-name>
+    <url-pattern>/UpdateReportServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>DeleteReportServlet</servlet-name>
+    <url-pattern>/DeleteReportServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>GetReportServlet</servlet-name>
+    <url-pattern>/GetReportServlet</url-pattern>
+  </servlet-mapping>
+  
+   <servlet-mapping>
+    <servlet-name>ListReportServlet</servlet-name>
+    <url-pattern>/ListReportServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name>
+    <url-pattern>/LoginServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+    <servlet-name>LogoutServlet</servlet-name>
+    <url-pattern>/LogoutServlet</url-pattern>
+  </servlet-mapping>
+ 
+ 
+  <welcome-file-list>
+    <welcome-file>login.jsp</welcome-file>
+  </welcome-file-list>
+
+</web-app>
